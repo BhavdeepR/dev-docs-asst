@@ -1,0 +1,5 @@
+{"text":"How can I install this on Windows?", "label":"install_setup"}
+{"text":"Why do I get a KeyError when calling load()", "label":"bug_error"}
+{"text":"What does the client.create() method return?", "label":"api_usage"}
+{"text":"How do I enable caching to improve speed?", "label":"performance"}
+{"text":"How do I set up authentication tokens?", "label":"how_to"}

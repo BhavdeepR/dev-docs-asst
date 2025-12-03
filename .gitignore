@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Jupyter/DS
+.ipynb_checkpoints/
+*.pickle
+*.joblib
+
+# OS
+.DS_Store
+
+# Models (optional: keep small checkpoints out of Git)
+models/

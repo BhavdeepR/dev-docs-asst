@@ -1,0 +1,10 @@
+{"text":"How do I install the package on macOS?", "label":"install_setup"}
+{"text":"pip install fails with permission denied", "label":"bug_error"}
+{"text":"What is the correct signature for the predict API?", "label":"api_usage"}
+{"text":"How can I speed up training on GPU?", "label":"performance"}
+{"text":"How do I configure logging in the library?", "label":"how_to"}
+{"text":"brew install fails because of Xcode tools", "label":"bug_error"}
+{"text":"What arguments does fit() accept?", "label":"api_usage"}
+{"text":"How to set environment variables for auth?", "label":"how_to"}
+{"text":"Installation on Ubuntu shows missing dependencies", "label":"install_setup"}
+{"text":"Model trains too slowly with large batch size", "label":"performance"}
